@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@import url("https://fonts.googleapis.com/css2?family=Modern+Antiqua&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+  overflow-x: hidden;
+
+}
+.navbar {
+  width: 100vw;
+  background-color: #000000;
+}
+.container {
+  padding: 10px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: larger;
+}
+.link {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  transition: all 0.3s ease-in;
+}
+.link a {
+  color: white;
+}
+.link a:hover {
+  color: goldenrod;
+}
+.logo {
+  text-decoration: none;
+  color: white;
+  transition: all 0.5s ease-out;
+}
+.logo:hover {
+  text-shadow: 2px 3px 5px red;
+}
+span {
+  font-size: larger;
+  color: goldenrod;
+}
+
+.call-btn {
+  padding: 10px 20px;
+  border: 1px solid goldenrod;
+  background-color: transparent;
+  font-size: 15px;
+  color: bisque;
+  transition: all 0.5s ease-in-out;
+}
+.call-btn:hover {
+  background-color: goldenrod;
+  border: gold;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+/* Navbar container2 */
+.nav-menu {
+  width: 100vw;
+  background-color: black;
+  display: flex;
+  padding: 20px 400px;
+  list-style: none;
+  align-items: center;
+  justify-content: space-between;
+  font-size: larger;
+  position: sticky;
+  top: 0;
+}
+.nav-menu a {
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+.nav-menu a:hover {
+  color: goldenrod;
+  border-bottom: 1px solid goldenrod;
+}
+.about-section {
+  margin: 0;
+  width: 100vw;
+  height: 90vh;
+  background-image: url(/bg-1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.heading {
+  width: 100vw;
+  display: block;
+  padding-left: 60px;
+  padding-top: 170px;
+}
+.heading h1 {
+  font-size: 80px;
+  color: rgb(240, 228, 228);
+}
+.order-btn {
+  margin-top: 20px;
+  font-size: 30px;
+  padding: 8px 15px;
+  background-color: transparent;
+  color: goldenrod;
+  border: 1px solid goldenrod;
+  transition: all 0.5s ease-in-out;
+}
+.order-btn:hover {
+  background-color: goldenrod;
+  color: black;
+  cursor: pointer;
+}
+
+.red-velbet {
+  width: 100vw;
+  background-color: black;
+  color: whitesmoke;
+}
+.about {
+  padding: 50px 450px;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 20px;
+  color: rosybrown;
+}
+.item1 {
+  padding: 40px 80px;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.about-item {
+  width: 50%;
+  font-size: larger;
+}
+.about-item h3 {
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-style: italic;
+  line-height: 50px;
+  color: gold;
+}
+.about-item p {
+  font-size: 22px;
+  font-family: "Times New Roman", Times, serif;
+}
+.imgs img {
+  width: 500px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cakes {
+  padding: 20px 50px;
+  width: 100vw;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  background-color: black;
+}
+.item {
+  padding: 10px;
+  border: 1px solid black;
+  background-color: rgb(41, 25, 25);
+  width: 400px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: larger;
+  line-height: 1.5;
+  color: white;
+  height: auto;
+  align-content: center;
+}
+.item h3 {
+  color: gold;
+}
+.item img {
+  width: 80%;
+  margin-bottom: 20px;
+}
+.btn {
+  margin-top: 20px;
+  padding: 20px 30px;
+  font-size: larger;
+  border-radius: 10px;
+  border: none;
+  transition: all 1s ease-in-out;
+}
+.btn:hover {
+  background-color: goldenrod;
+  color: black;
+  cursor: pointer;
+}
+.vid {
+  width: 100vw;
+  padding: 20px 70px;
+  background-color: black;
+}
+.vid video {
+  width: 90vw;
+  height: 70vh;
+}
+
+.footer-sec {
+  padding: 100px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  
+}
+.links {
+  width: 40%;
+  font-size: larger;
+  font-family: fantasy;
+}
+.links button {
+  margin: 30px 0;
+  padding: 5px 10px;
+  font-size: larger;
+  background-color: rgba(218, 165, 32, 0.815);
+  border: none;
+}
+.links button a {
+  color: black;
+  text-decoration: none;
+}
+.links button:hover {
+  background-color: rgb(236, 171, 7);
+}
+.footer-sec h3 {
+  color: gold;
+  padding-bottom: 20px;
+}
+.last {
+  background-color: gold;
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+.last span {
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .container  {
+    flex-direction:column;
+    gap: 5;
+    text-align: center;
+  }
+
+  .link {
+    display: none;
+  }
+
+  .call-btn {
+    width: 100%;
+  }
+
+  .nav-menu {
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+    padding: 5px;
+  }
+  
+  .cakes {
+    width: 100%;
+    grid-template-columns: 1fr;
+   
+  }
+  
+  .item {
+    width: 100%;
+  }
+  .item1 {
+    flex-direction: column;
+  }
+  .about-item {
+    padding: 0;
+    width: 100%;
+    font-size: small;
+  }
+  .footer-sec {
+    flex-direction: column;
+    width: 100%;
+  }
+  .footer-sec h1{
+    margin-bottom: 3rem;
+  }
+  .links {
+    width: 100%;
+    white-space: 10px;
+  }
+  .links button {
+    margin: 2px;
+    width: 100%;
+  }
+  .vid video {
+    width: 100%;
+  }
+
+  .location{
+    display: flex;
+    
+    gap: 5px;
+  }
+
+  .about {
+    padding: 0px 20px;
+    text-align: center;
+    font-style: italic;
+    font-size: large;
+    color: rosybrown;
+  }
+  .heading {
+    width: 100vw;
+    display: block;
+    padding-left: 10px;
+    padding-top: 170px;
+  }
+  .heading h1 {
+    font-size: 40px;
+    color: rgb(240, 202, 152);
+  }
+  .order-btn {
+    margin: 30px 20px;
+    background-color: rgb(182, 166, 73);
+    color: black;
+    width: 90%;
+  }
+}
